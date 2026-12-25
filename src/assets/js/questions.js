@@ -3,6 +3,7 @@
 const domains = [
   {
     name: "Feasibility Study",
+    chapter: 37,
     weight: 12,
     method:
       "Separate one-time project costs from annual savings and recurring expenses. State " +
@@ -16,6 +17,7 @@ const domains = [
   },
   {
     name: "Definition",
+    chapter: 38,
     weight: 14,
     method:
       "Turn a vague customer request into an acceptance test. Name the trigger, expected " +
@@ -30,6 +32,7 @@ const domains = [
   },
   {
     name: "System Design",
+    chapter: 5,
     weight: 23,
     method:
       "Sketch the signal path, label both endpoints and check the units at each step. " +
@@ -43,6 +46,7 @@ const domains = [
   },
   {
     name: "Development",
+    chapter: 13,
     weight: 16,
     method:
       "Trace one scan at a time. Record the last input, current input, stored state and " +
@@ -56,6 +60,7 @@ const domains = [
   },
   {
     name: "Deployment",
+    chapter: 11,
     weight: 15,
     method:
       "Identify which part of the installed path each test proves. Write what to record when " +
@@ -70,6 +75,7 @@ const domains = [
   },
   {
     name: "Operation and Maintenance",
+    chapter: 23,
     weight: 20,
     method:
       "Distinguish observed performance from assumptions. Use a time line to avoid counting " +
@@ -88,6 +94,7 @@ const questions = [
   {
     domain: 3,
     topic: "Linear signals",
+    chapter: 5,
     prompt:
       "A pressure transmitter maps 0–250 psi linearly to 4–20 mA. The controller reads 13.6 " +
       "mA. What pressure should the operator see?",
@@ -106,6 +113,7 @@ const questions = [
   {
     domain: 1,
     topic: "Simple payback",
+    chapter: 37,
     prompt:
       "A retrofit costs $120,000 installed. It saves $36,000 in scrap and $12,000 in energy " +
       "each year, with $8,000 in new annual service fees. Ignoring discounting, what is the " +
@@ -124,6 +132,7 @@ const questions = [
   {
     domain: 2,
     topic: "Acceptance criteria",
+    chapter: 38,
     prompt:
       "Operators say a new display must show a pump trip quickly. Which requirement makes " +
       "that expectation directly testable from the controller to the screen?",
@@ -141,6 +150,7 @@ const questions = [
   {
     domain: 4,
     topic: "PLC scan logic",
+    chapter: 13,
     prompt:
       "A PLC runs a task every 10 ms. A part sensor stays true for eight scans, then goes " +
       "false before the next part. Which implementation adds exactly one count per part?",
@@ -159,6 +169,7 @@ const questions = [
   {
     domain: 5,
     topic: "Site acceptance",
+    chapter: 11,
     prompt:
       "A factory test used simulated inputs. At the plant, two identical level transmitters " +
       "may be cross-wired. Which planned acceptance test directly checks the installed tag " +
@@ -179,6 +190,7 @@ const questions = [
   {
     domain: 6,
     topic: "Availability",
+    chapter: 23,
     prompt:
       "During 400 scheduled production hours a controller outage stops the line for 6 hours, " +
       "and a separate drive outage stops it for 4. There are no other stops. What was " +
@@ -198,6 +210,7 @@ const questions = [
   {
     domain: 3,
     topic: "Cascade control",
+    chapter: 2,
     prompt:
       "Steam pressure changes disturb jacket steam flow in seconds. Tank temperature reacts " +
       "minutes later. Both measurements are reliable. Which cascade arrangement can reject " +
@@ -217,6 +230,7 @@ const questions = [
   {
     domain: 6,
     topic: "Trend diagnosis",
+    chapter: 6,
     prompt:
       "On a test bench, a valve command ramps smoothly up and down. Measured stem position " +
       "repeatedly stays fixed, then jumps. Supply pressure is steady and an independent " +
@@ -236,6 +250,7 @@ const questions = [
   {
     domain: 4,
     topic: "Integral windup",
+    chapter: 2,
     prompt:
       "A simulated PI controller clamps its output at 100%, but its integral term keeps " +
       "growing. After the error reverses, the output stays pinned for a long time. Which " +
@@ -255,6 +270,7 @@ const questions = [
   {
     domain: 2,
     topic: "Interface requirements",
+    chapter: 35,
     prompt:
       "Two vendors both quote a production count. One means good units per shift, the other " +
       "means all units since power-up. What should the team settle before detailed design?",
@@ -273,6 +289,7 @@ const questions = [
   {
     domain: 1,
     topic: "Discounted cash flow",
+    chapter: 37,
     prompt:
       "A project costs $50,000 now and returns net cash of $30,000 at each of the next two " +
       "year-ends. At a 10% annual discount rate and zero residual value, what is its " +
@@ -291,6 +308,7 @@ const questions = [
   {
     domain: 5,
     topic: "Loop checkout",
+    chapter: 11,
     prompt:
       "At site checkout, a 0–100 °C linear instrument produces 4, 12 and 20 mA at the " +
       "correct test points. The analog input reports those currents correctly. The operator " +
@@ -310,6 +328,7 @@ const questions = [
   {
     domain: 3,
     topic: "Historian capacity",
+    chapter: 34,
     prompt:
       "A historian stores 250 tags, each sampled twice a second. Every sample consumes 12 " +
       "bytes including its timestamp. With no compression or extra overhead, how much " +
@@ -329,6 +348,7 @@ const questions = [
   {
     domain: 4,
     topic: "Factory testing",
+    chapter: 11,
     prompt:
       "A sequence must abandon a fill request and log a timeout when feedback never arrives. " +
       "The factory test already proves a normal fill. Which extra case best verifies the " +
@@ -348,6 +368,7 @@ const questions = [
   {
     domain: 6,
     topic: "Recovery evidence",
+    chapter: 27,
     prompt:
       "A plant has nightly configuration backups. Management asks whether a failed " +
       "workstation can be returned to service within two hours. Which evidence most directly " +
@@ -367,6 +388,7 @@ const questions = [
   {
     domain: 1,
     topic: "Benefits baseline",
+    chapter: 37,
     prompt:
       "A proposed changeover project promises to recover 20 minutes per change. The plant " +
       "runs three product families with very different changeovers. Which baseline gives the " +
@@ -386,6 +408,7 @@ const questions = [
   {
     domain: 2,
     topic: "Estimate completeness",
+    chapter: 38,
     prompt:
       "An approved project scope covers two panels, installation, integration and operator " +
       "training. A supplier quotes $80,000 for both panels and $12,000 for integration. " +
@@ -405,6 +428,7 @@ const questions = [
   {
     domain: 3,
     topic: "Differential pressure",
+    chapter: 5,
     prompt:
       "An orifice flow calculation uses a differential pressure signal that is linear in " +
       "pressure. At full flow of 600 L/min the differential is 100 kPa. With constant " +
@@ -424,6 +448,7 @@ const questions = [
   {
     domain: 5,
     topic: "Handover",
+    chapter: 1,
     prompt:
       "The plant accepted a corrected display during site testing. The archived project " +
       "still contains the old display. Which action best prevents the defect from returning " +
@@ -443,6 +468,7 @@ const questions = [
   {
     domain: 6,
     topic: "Change management",
+    chapter: 27,
     prompt:
       "A production team requests a permanent change to a batch report calculation used by " +
       "quality staff. What should happen before the revision is released?",
@@ -461,6 +487,7 @@ const questions = [
   {
     domain: 3,
     topic: "Communication media",
+    chapter: 15,
     prompt:
       "Two buildings are 600 m apart. The design requires a direct Ethernet link, no " +
       "intermediate powered equipment and no conductive path through the link. Which medium " +
@@ -480,6 +507,7 @@ const questions = [
   {
     domain: 2,
     topic: "Conflicting requirements",
+    chapter: 39,
     prompt:
       "Operations requests a two-second trend interval. Quality needs to reconstruct " +
       "one-second events. The project budget assumes one sample every ten seconds. What " +
@@ -500,6 +528,7 @@ const questions = [
   {
     domain: 4,
     topic: "Event timestamps",
+    chapter: 34,
     prompt:
       "A central collector receives buffered records from three PLCs after a communication " +
       "delay. Their clocks share a verified time base. Which data should the report sort on " +
@@ -519,6 +548,7 @@ const questions = [
   {
     domain: 1,
     topic: "Feasibility trials",
+    chapter: 32,
     prompt:
       "A vision system must distinguish two nearly identical labels on reflective packaging " +
       "at line speed. The supplier has demonstrated only matte samples at low speed. Which " +
@@ -538,6 +568,7 @@ const questions = [
   {
     domain: 6,
     topic: "Critical spares",
+    chapter: 29,
     prompt:
       "Only one spare can be stocked. Four component types have similar purchase costs and " +
       "failure rates. Which has the strongest case for a local spare?",
@@ -556,6 +587,7 @@ const questions = [
   {
     domain: 3,
     topic: "I/O sizing",
+    chapter: 12,
     prompt:
       "A panel must connect 70 analog inputs. The specification requires at least 20% of all " +
       "installed channels to remain unused after connection. Cards have 8 channels each. " +
@@ -575,6 +607,7 @@ const questions = [
   {
     domain: 4,
     topic: "Data quality",
+    chapter: 19,
     prompt:
       "An operator screen receives a stale quality flag for a tank level. The approved " +
       "display standard allows a last known value only if the operator can tell it is stale " +
@@ -594,6 +627,7 @@ const questions = [
   {
     domain: 5,
     topic: "Site discrepancies",
+    chapter: 11,
     prompt:
       "An approved site test requires a status change within 2 seconds. One station takes 5 " +
       "seconds, although the other stations pass. What is the defensible way to close this " +
@@ -614,6 +648,7 @@ const questions = [
   {
     domain: 6,
     topic: "Training outcomes",
+    chapter: 18,
     prompt:
       "After several incorrect product selections, a supervisor wants evidence that " +
       "operators can choose and verify the right recipe. Which outcome measures the skill " +
@@ -633,6 +668,7 @@ const questions = [
   {
     domain: 3,
     topic: "Boundary testing",
+    chapter: 13,
     prompt:
       "A status flag must turn on at or above 80%, stay on until the value is at or below " +
       "75%, then turn off. Starting with the flag off, which sequence tests both exact " +

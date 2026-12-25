@@ -6,6 +6,7 @@
   <title>CAPtrainer · ISA CAP practice</title>
   <link rel="stylesheet" href="src/assets/css/trainer.css">
   <script defer src="src/assets/js/questions.js"></script>
+  <script defer src="src/assets/js/chapters.js"></script>
   <script defer src="src/assets/js/session.js"></script>
   <script defer src="src/assets/js/trainer.js"></script>
 </head>
@@ -23,12 +24,13 @@
       <nav aria-label="Study tools">
         <button id="quiz-tab" aria-pressed="true">Diagnostic</button>
         <button id="plan-tab" aria-pressed="false">Study plan</button>
+        <a href="chapters.html" target="_blank" rel="noopener">Chapters ↗</a>
       </nav>
     </div>
   </header>
   <main class="wrap">
     <noscript>Enable JavaScript to use the interactive questions and save your results.</noscript>
-    <p class="eyebrow">ISA Certified Automation Professional</p>
+    <p class="eyebrow">ISA CAP · Automation Body of Knowledge · Fourth edition</p>
     <section id="quiz">
       <h1 id="quiz-title">Practice diagnostic</h1>
       <div class="columns">
@@ -43,6 +45,7 @@
             <div id="feedback" role="status" hidden>
               <strong id="grade"></strong>
               <p id="why"></p>
+              <a id="reading" target="_blank" rel="noopener"></a>
             </div>
             <div class="actions">
               <button class="text-button" id="unsure" type="button">I'm not sure</button>
@@ -97,6 +100,9 @@
           <p class="eyebrow">2–3 hours per week</p>
           <h2 id="week">Your first week</h2>
           <ol id="sessions"></ol>
+          <p class="small">After the diagnostic, work through three exercises a week in
+            <a href="chapters.html" target="_blank" rel="noopener">fourth-edition practice ↗</a>.
+            Start with a missed topic or follow the book in order.</p>
           <p class="small">Optional extra hour · Wait a day, then redo the hardest examples
             from memory. Change a number or condition to test your reasoning.</p>
         </aside>
@@ -127,6 +133,7 @@
       <div class="links"></div>
       <p class="method"></p>
       <p class="drill"></p>
+      <a class="chapter-link" target="_blank" rel="noopener"></a>
       <details><summary>Check your reasoning</summary><p></p></details>
     </article>
   </template>

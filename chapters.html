@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fourth edition · CAPtrainer</title>
+  <link rel="stylesheet" href="src/assets/css/trainer.css">
+  <link rel="stylesheet" href="src/assets/css/chapters.css">
+  <script defer src="src/assets/js/chapters.js"></script>
+  <script defer src="src/assets/js/reader.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#103b42"/>
+          <path d="M5 21h7l4-12 5 18 4-12h6" stroke="#84f1c9" fill="none"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+        </svg>
+        <span>CAP<span>trainer</span></span>
+      </a>
+      <a class="text-button" href="index.html">← Diagnostic</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to browse the chapter exercises.</noscript>
+    <p class="eyebrow">A Guide to the Automation Body of Knowledge · Fourth edition</p>
+    <h1>Chapter practice</h1>
+    <div class="columns">
+      <article class="panel question">
+        <label class="chapter-select" for="picker">Jump to a chapter</label>
+        <select id="picker"></select>
+        <div class="line">
+          <span id="reference" class="tag"></span>
+          <span id="session-number"></span>
+        </div>
+        <h2 id="lesson" tabindex="-1"></h2>
+        <p id="idea"></p>
+        <h3>Try it without notes</h3>
+        <p id="exercise"></p>
+        <details id="reasoning">
+          <summary>Show worked answer</summary>
+          <p id="solution"></p>
+        </details>
+        <label class="review">
+          <input id="reviewed" type="checkbox"> I reviewed this chapter exercise
+        </label>
+        <div class="actions">
+          <a id="previous" class="text-button">← Previous</a>
+          <a id="next-lesson" class="primary">Next chapter →</a>
+        </div>
+      </article>
+      <aside>
+        <div class="tracker">
+          <div class="line">
+            <h2 id="group"></h2>
+            <span>3 × 40 min</span>
+          </div>
+          <nav id="trio" aria-label="Chapters in this study week"></nav>
+          <div class="line">
+            <span>Exercises reviewed</span>
+            <span id="count" role="status"></span>
+          </div>
+          <progress id="progress" aria-label="Exercises reviewed"></progress>
+          <a id="continue">Next unreviewed chapter →</a>
+        </div>
+        <section class="pace">
+          <h2>One 40-minute session</h2>
+          <ol>
+            <li><strong>15 min</strong> · Read the idea and sketch your own example.
+              If you have the book, skim the relevant section.</li>
+            <li><strong>15 min</strong> · Solve the exercise and check the reasoning.</li>
+            <li><strong>10 min</strong> · Change one condition. Explain how the result changes.</li>
+          </ol>
+        </section>
+      </aside>
+    </div>
+    <footer>
+      <span id="storage" role="status"></span>
+      <span>Original exercises · Chapter starts from
+        <a href="https://doi.org/10.1002/9781394402205" target="_blank"
+           rel="noopener noreferrer">Wiley’s fourth edition ↗</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>

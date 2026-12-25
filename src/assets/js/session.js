@@ -85,10 +85,11 @@ function weeklyPlan(result) {
     if (!focus.includes(row)) focus.push(row);
   }
   const study = focus.map(row => {
-    const topic = row.missed.map(i => questions[i].topic).join(", ");
-    const target = topic || row.name;
-    return target + " — Spend 15 minutes working through the reasoning, " +
-      "15 on the extra exercise and 10 explaining a new example without notes.";
+    const item = questions[row.missed[0]];
+    const topic = item?.topic || row.name;
+    const chapter = item?.chapter || row.chapter;
+    return topic + " · " + chapterReference(chapter) + ". Spend 15 minutes reviewing the " +
+      "idea, 15 on the chapter exercise and 10 explaining a new example without notes.";
   });
   const last = result.review.length
     ? "Retry missed items from memory for 20 minutes. Spend 20 minutes explaining why " +

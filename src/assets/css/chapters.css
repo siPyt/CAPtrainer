@@ -1,0 +1,48 @@
+a.brand { color: var(--ink); text-decoration: none; }
+.chapter-select { font-size: .88rem; font-weight: 600; color: var(--sub); }
+#picker {
+  display: block;
+  width: 100%;
+  margin: 6px 0 25px;
+  padding: 11px;
+  font: inherit;
+  background: var(--page);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.question { min-width: 0; }
+#lesson { margin: 16px 0 10px; font-size: 1.6rem; }
+h3 { margin: 25px 0 6px; font-size: 1.04rem; }
+#reasoning { margin-top: 20px; padding: 14px 16px; background: var(--tint); border-radius: 10px; }
+#solution { margin-top: 10px; }
+.review { display: flex; gap: 10px; align-items: center; margin-top: 20px; cursor: pointer; }
+.review input { width: 19px; height: 19px; accent-color: var(--accent); margin: 0; }
+.actions { padding-top: 17px; border-top: 1px solid var(--line); }
+.actions a { text-decoration: none; font-weight: 600; }
+#next-lesson { margin-left: auto; border-radius: 9px; }
+#trio { display: grid; gap: 8px; margin: 20px 0 26px; }
+#trio a {
+  color: #e1f5f3;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #477077;
+  font-size: .95rem;
+}
+#trio a:hover { border-color: white; }
+#trio a[aria-current] { color: #123a41; background: #a3f3d5; font-weight: 600; }
+#continue { color: #a3f3d5; font-weight: 600; }
+#progress { margin: 12px 0 16px; }
+.pace ol { padding-left: 1.25rem; margin-top: 14px; }
+.pace li { margin: 10px 0; }
+@media (max-width: 540px) {
+  #picker { font-size: .9rem; }
+  #lesson { font-size: 1.35rem; }
+  .line { flex-wrap: wrap; }
+}
+@media print {
+  #picker, .chapter-select, .review, .tracker { display: none; }
+  .columns { display: block; }
+  #reasoning { background: white; }
+}

@@ -1,5 +1,14 @@
 # CAPtrainer history
 
+## 2026.12.25-00003 · 2026-12-25
+
+Matched the diagnostic, follow-up exercises and first worksheet to fourth-edition chapter
+starts. Added 39 independent worked exercises, weekly study groups and local review marks.
+Verified navigation, review storage and the original scoring workflow in Chrome.
+
+Applied the universal guide, HTML, CSS, JavaScript and accessibility guidance.
+Roles used were Expert Prompt Engineer and Frontend Engineer.
+
 ## 2026.12.25-00002 · 2026-12-25
 
 Added a 30-question diagnostic, domain review, extra exercises and a two-page worksheet.

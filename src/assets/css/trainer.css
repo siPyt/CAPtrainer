@@ -41,8 +41,20 @@ header { background: var(--paper); border-bottom: 1px solid var(--line); }
 .brand { font-weight: 800; letter-spacing: -1px; font-size: 1.4rem; gap: 10px; }
 .brand span span { font-weight: 500; }
 nav { gap: 3px; }
-nav button { padding: 8px 18px; color: var(--sub); font-size: .94rem; }
-nav button[aria-pressed="true"], nav button:hover { color: var(--accent); background: var(--tint); }
+header nav :is(button, a) {
+  padding: 8px 18px;
+  color: var(--sub);
+  font-size: .94rem;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 9px;
+}
+header nav :is([aria-pressed="true"], button:hover, a:hover) {
+  color: var(--accent);
+  background: var(--tint);
+}
+#reading, .chapter-link { display: inline-block; font-size: .92rem; margin: 10px 0 3px; }
+.chapter-link { margin: 0 0 12px; }
 main { padding: clamp(26px, 5vh, 56px) 0 24px; }
 .eyebrow {
   font-size: .75rem;
@@ -219,11 +231,14 @@ th:first-child, td:first-child { text-align: left; }
   .columns, #plan .columns, #drills { grid-template-columns: 1fr; }
   #numbers button { min-height: 42px; }
 }
+@media (max-width: 640px) {
+  .bar:has(nav) { flex-direction: column; padding: 9px 0; }
+  header nav :is(button, a) { padding: 7px 10px; font-size: .84rem; }
+}
 @media (max-width: 540px) {
   .wrap { width: 93%; }
   .brand { font-size: 1.08rem; gap: 5px; }
   .brand svg { width: 26px; }
-  nav button { padding: 7px; font-size: .82rem; }
   .bar { min-height: 64px; gap: 3px; }
   .panel, .tracker { padding: 17px; }
   .option { padding: 9px; gap: 10px; min-height: 54px; }

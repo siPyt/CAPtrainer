@@ -77,6 +77,11 @@ function drawOptions(item, selected) {
   });
 }
 
+function setReading(link, number) {
+  link.href = "chapters.html#chapter-" + number;
+  link.textContent = "Fourth edition · " + chapterReference(number) + " ↗";
+}
+
 function showQuestion(index, justAnswered = false) {
   const session = temporary || baseline;
   session.position = index;
@@ -102,6 +107,7 @@ function showQuestion(index, justAnswered = false) {
     const verdict = right ? "Correct" : selected === unsure ? "Let's work it out" : "Review";
     get("grade").textContent = verdict + " · " + item.answer + " · " + item.topic;
     get("why").textContent = item.why;
+    setReading(get("reading"), item.chapter);
     get("next").textContent = remaining === undefined
       ? temporary ? "Finish practice" : "View results"
       : "Next question →";
@@ -131,6 +137,7 @@ function drawDrills(result) {
     element.querySelector("h3").textContent = row.name;
     element.querySelector(".method").textContent = row.method;
     element.querySelector(".drill").textContent = row.drill;
+    setReading(element.querySelector(".chapter-link"), row.chapter);
     element.querySelector("details p").textContent = row.solution;
     for (const index of row.missed) {
       const link = document.createElement("button");

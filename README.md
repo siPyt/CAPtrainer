@@ -19,6 +19,22 @@ whole folder first. No installation or account is needed. For a paper copy of qu
 If another hour is available, wait a day and use **Retry missed** without your notes.
 Change one condition in a problem and explain whether the answer changes.
 
+## Fourth-edition chapter practice
+
+Open [chapters.html](chapters.html) locally for 39 original exercises with worked answers.
+The suggested sequence groups three chapters per week over 13 weeks. You can jump to any
+topic from the chapter selector or from a checked diagnostic answer. Your review marks
+are saved separately from the diagnostic score in your browser.
+
+The reading references use the published contents of [A Guide to the Automation Body of
+Knowledge, Fourth Edition][book]. The printed page numbers identify chapter starts.
+The lesson headings and suggested matches are independent study aids. They have not been
+checked against the full text. The trainer works offline and does not access an ebook account.
+
+In a 40-minute session, spend 15 minutes on the idea, 15 solving and checking the exercise,
+then 10 changing one assumption and explaining the result. For example, try
+[Chapter 5 on transmitter scaling](chapters.html#chapter-5) after question 1.
+
 ## Interpreting the results
 
 - Pick an answer and select **Check answer** to see the reasoning. **I'm not sure** records
@@ -40,6 +56,7 @@ Change one condition in a problem and explain whether the answer changes.
 - For Q18, see [ISA's differential pressure example][dp].
 
 [prep]: https://www.isa.org/certification/cap/exam-preparation
+[book]: https://doi.org/10.1002/9781394402205
 [scale]: https://knowledge.ni.com/KnowledgeArticleDetails?id=kA00Z000000PASfSAO
 [cascade]: https://controlguru.com/the-cascade-control-architecture/
 [windup]:
