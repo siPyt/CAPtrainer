@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAPtrainer · ISA CAP practice</title>
+  <link rel="stylesheet" href="src/assets/css/trainer.css">
+  <script defer src="src/assets/js/questions.js"></script>
+  <script defer src="src/assets/js/session.js"></script>
+  <script defer src="src/assets/js/trainer.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#103b42"/>
+          <path d="M5 21h7l4-12 5 18 4-12h6" stroke="#84f1c9" fill="none"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+        </svg>
+        <span>CAP<span>trainer</span></span>
+      </div>
+      <nav aria-label="Study tools">
+        <button id="quiz-tab" aria-pressed="true">Diagnostic</button>
+        <button id="plan-tab" aria-pressed="false">Study plan</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to use the interactive questions and save your results.</noscript>
+    <p class="eyebrow">ISA Certified Automation Professional</p>
+    <section id="quiz">
+      <h1 id="quiz-title">Practice diagnostic</h1>
+      <div class="columns">
+        <article class="panel question">
+          <div class="line">
+            <span id="domain" class="tag"></span>
+            <span id="position"></span>
+          </div>
+          <form id="question-form">
+            <h2 id="prompt" tabindex="-1"></h2>
+            <fieldset id="options" aria-labelledby="prompt"></fieldset>
+            <div id="feedback" role="status" hidden>
+              <strong id="grade"></strong>
+              <p id="why"></p>
+            </div>
+            <div class="actions">
+              <button class="text-button" id="unsure" type="button">I'm not sure</button>
+              <button class="primary" id="check" type="submit" disabled>Check answer</button>
+              <button class="text-button" id="to-plan" type="button" hidden>Study plan</button>
+              <button class="primary" id="next" type="button" hidden>Next question</button>
+            </div>
+          </form>
+        </article>
+        <aside>
+          <section class="tracker" aria-label="Question navigator">
+            <div class="line"><h2>Progress</h2><span id="completed"></span></div>
+            <progress id="bar" aria-label="Questions checked"></progress>
+            <div id="numbers"></div>
+            <div class="key">
+              <span><i>✓</i> Correct</span>
+              <span><i>↺</i> Review</span>
+            </div>
+          </section>
+          <section class="pace">
+            <p id="pace-label" class="eyebrow">This week · 3 × 40 min</p>
+            <p id="pace-tip"></p>
+            <button class="text-button" id="guide">See my study plan →</button>
+            <a class="paper-link" href="CAP-first-session.pdf" target="_blank" rel="noopener">
+              First six questions · PDF ↗
+            </a>
+          </section>
+        </aside>
+      </div>
+    </section>
+    <section id="plan" hidden>
+      <h1 tabindex="-1" id="plan-title">Your study plan</h1>
+      <p id="retry-status" role="status" hidden></p>
+      <div class="columns">
+        <article class="panel results">
+          <p class="eyebrow">First attempts</p>
+          <h2 id="total"></h2>
+          <p id="advice"></p>
+          <table>
+            <caption>Scores across the six CAP domains</caption>
+            <thead><tr><th>Domain</th><th>Exam weight</th><th>Correct / tried</th></tr></thead>
+            <tbody id="scores"></tbody>
+          </table>
+          <p class="small">“I'm not sure” counts as a miss. These practice scores cannot
+            predict a passing result.</p>
+          <div class="actions">
+            <button class="primary" id="resume">Resume</button>
+            <button class="secondary" id="retry">Retry missed</button>
+          </div>
+        </article>
+        <aside class="panel schedule">
+          <p class="eyebrow">2–3 hours per week</p>
+          <h2 id="week">Your first week</h2>
+          <ol id="sessions"></ol>
+          <p class="small">Optional extra hour · Wait a day, then redo the hardest examples
+            from memory. Change a number or condition to test your reasoning.</p>
+        </aside>
+      </div>
+      <h2 class="section-title">Extra practice</h2>
+      <p>Missed topics come first, ranked by exam weight and the share of each set missed.</p>
+      <div id="drills"></div>
+      <div class="actions">
+        <button class="secondary" id="print">Print study plan</button>
+        <button class="text-button" id="reset">Reset diagnostic</button>
+      </div>
+    </section>
+    <footer>
+      <span id="storage" role="status"></span>
+      <span>Independent practice · <a href="https://www.isa.org/certification/cap/body-of-knowledge"
+        target="_blank" rel="noopener noreferrer">ISA exam outline ↗</a></span>
+    </footer>
+  </main>
+  <template id="choice-template">
+    <label class="option">
+      <input type="radio" name="choice">
+      <span class="letter"></span><span class="answer"></span><span class="mark"></span>
+    </label>
+  </template>
+  <template id="drill-template">
+    <article class="panel exercise">
+      <h3></h3>
+      <div class="links"></div>
+      <p class="method"></p>
+      <p class="drill"></p>
+      <details><summary>Check your reasoning</summary><p></p></details>
+    </article>
+  </template>
+</body>
+</html>
